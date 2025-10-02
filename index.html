@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Greenmart || Grocery Store</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-[#eee]">
+    <!-- 1.Header section start -->
+    <header>
+      <div class="2xl:container mx-auto bg- bg-[#FFF] shadow-xl">
+        <div class="w-[90%] mx-auto grid grid-cols-2 lg:grid-cols-3 py-5">
+          <!-- logo -->
+          <div class="flex flex-row gap-1">
+            <i
+              class="fa-solid fa-basket-shopping text-[20px] mt-1 text-green-900"
+            ></i>
+
+            <p class="font-[poppins] text-[21px] font-[600] text-green-900">
+              Greenmart
+            </p>
+          </div>
+          <!-- nav links -->
+          <div class="hidden lg:block">
+            <ul
+              class="flex flex-row justify-between bg-center gap-3 font-[poppins] text-[16px] font-[400]"
+            >
+              <a href="#Home"><li class="hover:text-green-950">Home</li></a>
+              <a href="#Features"
+                ><li class="hover:text-green-950">Features</li></a
+              >
+              <a href="#Products"
+                ><li class="hover:text-green-950">Products</li></a
+              >
+              <a href="#Categories"
+                ><li class="hover:text-green-950">categories</li></a
+              >
+              <a href="#Review"><li class="hover:text-green-950">Review</li></a>
+              <a href="#Blogs"><li class="hover:text-green-950">Blogs</li></a>
+            </ul>
+          </div>
+          <!-- search,cart,login,menu -->
+          <div class="flex flex-row justify-end gap-1">
+            <!-- search icon -->
+            <div
+              class="flex items-center justify-center w-9 h-9 border-0 rounded-sm bg-green-200 hover:bg-green-900"
+              id="search-icon"
+            >
+              <i class="fa-solid fa-magnifying-glass text-[21px]"></i>
+            </div>
+            <!-- cart icon -->
+            <div
+              class="flex items-center justify-center w-9 h-9 border-0 rounded-sm bg-green-200 hover:bg-green-900"
+            >
+              <i class="fa-solid fa-cart-shopping text-[21px]"></i>
+            </div>
+            <!-- profile icon -->
+            <div
+              class="flex items-center justify-center w-9 h-9 border-0 rounded-sm bg-green-200 hover:bg-green-900"
+            >
+              <i class="fa-solid fa-user text-[21px]"></i>
+            </div>
+            <!-- menu icon -->
+            <div
+              class="flex items-center justify-center w-9 h-9 border-0 rounded-sm bg-green-200 hover:bg-green-900 lg:hidden"
+              id="menu-icon"
+            >
+              <i class="fa-solid fa-bars text-[21px]"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- small screen nav bar -->
+      <div
+        class="bg-white shadow-lg w-[100%] md:w-[100%] mx-auto py-16 rounded-lg sticky top-0 z-50 max-w-4xl hidden"
+        id="navbar"
+      >
+        <ul
+          class="text-[16px] font-[poppins] flex flex-col justify-between items-center gap-5 lg:hidden"
+        >
+          <a href="#Home"><li class="hover:text-green-950">Home</li></a>
+          <a href="#Features"><li class="hover:text-green-950">Features</li></a>
+          <a href="#Products"><li class="hover:text-green-950">Products</li></a>
+          <a href="#Categories"
+            ><li class="hover:text-green-950">categories</li></a
+          >
+          <a href="#Review"><li class="hover:text-green-950">Review</li></a>
+          <a href="#Blogs"><li class="hover:text-green-950">Blogs</li></a>
+        </ul>
+      </div>
+
+      <!-- Search Box -->
+      <div
+        class="hidden w-[90%] mx-auto bg-green-200 rounded-lg p-28 shadow-lg fixed top-28 left-1/2 transform -translate-x-1/2 z-50 max-w-4xl"
+        id="search-box"
+      >
+        <div
+          class="flex flex-col md:flex-row gap-3 justify-center items-center"
+        >
+          <input
+            type="search"
+            placeholder="Search groceries..."
+            class="w-[90%] px-3 py-2 border rounded-lg focus:outline-none font-[poppins]"
+          />
+
+          <button
+            class="rounded py-2 px-3 font-[poppins] bg-green-800 text-white hover:bg-yellow-500"
+          >
+            search
+          </button>
+        </div>
+      </div>
+    </header>
+    <!-- Header section end -->
+
+    <!--2. Home section start -->
+    <section class="" id="Home">
+      <div class="hero-banner 2xl:container mx-auto">
+        <div class="w-[90%] h-[100%] mx-auto grid grid-cols-1">
+          <div class="h-[100%] flex flex-col justify-center items-center gap-3">
+            <h1
+              class="font-[poppins] font-[600] text-[30px] text-white text-center"
+            >
+              Fresh And <span class="text-green-900">Organic</span> Products For
+              You
+            </h1>
+            <p
+              class="font-[poppins] text-[18px] font-[400] text-white text-center"
+            >
+              Lorem ipsum dolor sit amet consectetur adipisicing elit.Lorem
+              ipsum dolor sit amet.
+            </p>
+            <p class="font-[poppins] text-[18px] font-[400] text-white"></p>
+
+            <button
+              class="bg-green-500 px-4 py-2 rounded border-black font-[poppins]"
+            >
+              shop Now
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Home section end -->
+
+    <!-- 3.Features section start -->
+    <section class="py-5" id="Features">
+      <div class="2xl:container mx-auto py-5">
+        <div class="w-[90%] mx-auto py-5">
+          <h1 class="text-center font-[poppins] text-[30px] font-[500]">
+            Our<span class="bg-orange-500 px-4 text-white ml-3">Features</span>
+          </h1>
+        </div>
+        <div class="w-[90%] mx-auto grid grid-cols-1 md:grid-cols-3 gap-4 py-5">
+          <!-- cards start -->
+          <div class="bg-[#fff] rounded-sm">
+            <div
+              class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+            >
+              <img
+                src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/feature1.jpg"
+                alt="organic-img"
+                class="h-[200px]"
+              />
+              <h1
+                class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+              >
+                Fresh And Organic
+              </h1>
+              <p class="font-[poppins] text-center text-[14px]">
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+              </p>
+              <button
+                class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+              >
+                Read More
+              </button>
+            </div>
+          </div>
+
+          <div class="bg-[#fff] rounded-sm">
+            <div
+              class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+            >
+              <img
+                src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/feature2.jpg"
+                alt="organic-img"
+                class="h-[200px]"
+              />
+              <h1
+                class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+              >
+                Free Delivery
+              </h1>
+              <p class="font-[poppins] text-center text-[14px]">
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+              </p>
+              <button
+                class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+              >
+                Read More
+              </button>
+            </div>
+          </div>
+
+          <div class="bg-[#fff] rounded-sm">
+            <div
+              class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+            >
+              <img
+                src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/feature3.jpg"
+                alt="organic-img"
+                class="h-[200px]"
+              />
+              <h1
+                class="font-[poppins] font-[500] text-green-900 text-center text-[20px]"
+              >
+                Easy Payments
+              </h1>
+              <p class="font-[poppins] text-center text-[14px]">
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+              </p>
+              <button
+                class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+              >
+                Read More
+              </button>
+            </div>
+          </div>
+
+          <!-- cards end -->
+        </div>
+      </div>
+    </section>
+    <!--Features section End  -->
+
+    <!-- 4.Products section -->
+    <section class="py-5" id="Products">
+      <div class="2xl:container mx-auto py-5">
+        <div class="w-[90%] mx-auto py-5">
+          <h1 class="text-center font-[poppins] text-[30px] font-[500]">
+            Our<span class="bg-orange-500 px-4 text-white ml-3">Products</span>
+          </h1>
+        </div>
+        <div class="w-[90%] mx-auto grid grid-cols-1 md:grid-cols-3 gap-4 py-5">
+          <!-- cards start-->
+
+          <div class="bg-[#fff] rounded-sm">
+            <div
+              class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+            >
+              <img
+                src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/products/orange.jpg"
+                alt="organic-img"
+                class="h-[200px]"
+              />
+              <h1
+                class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+              >
+                Fresh Orange
+              </h1>
+              <p class="font-[poppins] text-center text-[14px]">$4.99-$10.99</p>
+              <button
+                class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <div class="bg-[#fff] rounded-sm">
+            <div
+              class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+            >
+              <img
+                src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/products/onion.jpg"
+                alt="organic-img"
+                class="h-[200px]"
+              />
+              <h1
+                class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+              >
+                Fresh Onion
+              </h1>
+              <p class="font-[poppins] text-center text-[14px]">$4.99-$10.99</p>
+              <button
+                class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <div class="bg-[#fff] rounded-sm">
+            <div
+              class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+            >
+              <img
+                src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/products/meat.jpg"
+                alt="organic-img"
+                class="h-[200px]"
+              />
+              <h1
+                class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+              >
+                Fresh Meat
+              </h1>
+              <p class="font-[poppins] text-center text-[14px]">$4.99-$10.99</p>
+              <button
+                class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+          <!-- cards end -->
+        </div>
+      </div>
+    </section>
+    <!-- Products end section -->
+
+    <!-- 5.categories section -->
+    <section id="Categories" class="py-5">
+      <div class="2xl:container mx-auto py-5">
+        <div class="w-[90%] mx-auto py-5">
+          <h1 class="text-center font-[poppins] text-[30px] font-[500]">
+            Our<span class="bg-orange-500 px-4 text-white ml-3"
+              >Categories</span
+            >
+          </h1>
+        </div>
+        <div
+          class="w-[90%] mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 py-5"
+        >
+          <!-- card start -->
+          <div class="bg-[#fff] rounded-sm">
+            <div
+              class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+            >
+              <img
+                src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/categories/vegetables.jpg"
+                alt="organic-veg"
+                class="h-[200px]"
+              />
+              <h1
+                class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+              >
+                Organic Vegitables
+              </h1>
+              <p class="font-[poppins] text-center text-[14px]">Upto 45% off</p>
+              <button
+                class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+              >
+                Read More
+              </button>
+            </div>
+          </div>
+          <!-- card end -->
+          <!-- card start -->
+          <div class="bg-[#fff] rounded-sm">
+            <div
+              class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+            >
+              <img
+                src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/categories/fruits.jpg"
+                alt="organic-Fruits"
+                class="h-[200px]"
+              />
+              <h1
+                class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+              >
+                Fresh Fruits
+              </h1>
+              <p class="font-[poppins] text-center text-[14px]">Upto 45% off</p>
+              <button
+                class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+              >
+                Read More
+              </button>
+            </div>
+          </div>
+          <!-- card end -->
+          <!-- card start -->
+          <div class="bg-[#fff] rounded-sm">
+            <div
+              class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+            >
+              <img
+                src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/categories/dairy.jpg"
+                alt="organic-veg"
+                class="h-[200px]"
+              />
+              <h1
+                class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+              >
+                Dairy Products
+              </h1>
+              <p class="font-[poppins] text-center text-[14px]">Upto 45% off</p>
+              <button
+                class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+              >
+                Read More
+              </button>
+            </div>
+          </div>
+          <!-- card end -->
+          <!-- card start -->
+          <div class="bg-[#fff] rounded-sm">
+            <div
+              class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+            >
+              <img
+                src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/categories/meat%20products.jpg"
+                alt="organic-veg"
+                class="h-[200px]"
+              />
+              <h1
+                class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+              >
+                Fresh meat
+              </h1>
+              <p class="font-[poppins] text-center text-[14px]">Upto 45% off</p>
+              <button
+                class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+              >
+                Read More
+              </button>
+            </div>
+          </div>
+          <!-- card end -->
+        </div>
+      </div>
+    </section>
+    <!-- categories end section  -->
+
+    <!--6. review section -->
+    <section id="Review" class="py-5">
+      <div class="2xl:container mx-auto py-5">
+        <div class="w-[90%] mx-auto py-5">
+          <h1 class="text-center font-[poppins] text-[30px] font-[500]">
+            Our<span class="bg-orange-500 px-4 text-white ml-3">Reviews</span>
+          </h1>
+        </div>
+        <div class="w-[90%] mx-auto grid grid-cols-1 gap-4 py-5 md:grid-cols-3">
+          <!-- cart start -->
+          <div class="bg-[#fff] rounded-sm">
+            <div
+              class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+            >
+              <img
+                src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/reviews/img1.jpg"
+                alt="review"
+                class="h-32 w-32 border rounded-full"
+              />
+              <h1
+                class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+              >
+                John Doe
+              </h1>
+              <p class="font-[poppins] text-center text-[14px]">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Exercitationem, natus.
+              </p>
+              <div class="text-yellow-400 text-xl">⭐⭐⭐⭐⭐</div>
+            </div>
+          </div>
+          <!-- cart end -->
+          <!-- cart start -->
+          <div class="bg-[#fff] rounded-sm">
+            <div
+              class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+            >
+              <img
+                src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/reviews/img2.jpg"
+                alt="organic-veg"
+                class="h-32 w-32 border rounded-full"
+              />
+              <h1
+                class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+              >
+                John Doe
+              </h1>
+              <p class="font-[poppins] text-center text-[14px]">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Exercitationem, natus.
+              </p>
+              <div class="text-yellow-400 text-xl">⭐⭐⭐⭐⭐</div>
+            </div>
+          </div>
+          <!-- cart end -->
+          <!-- cart start -->
+          <div class="bg-[#fff] rounded-sm">
+            <div
+              class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+            >
+              <img
+                src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/reviews/img3.jpg"
+                alt="organic-veg"
+                class="h-32 w-32 border rounded-full"
+              />
+              <h1
+                class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+              >
+                John Doe
+              </h1>
+              <p class="font-[poppins] text-center text-[14px]">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Exercitationem, natus.
+              </p>
+              <div class="text-yellow-400 text-xl">⭐⭐⭐⭐⭐</div>
+            </div>
+          </div>
+          <!-- cart end -->
+        </div>
+      </div>
+    </section>
+    <!-- review end section  -->
+
+    <!--7. blogs section -->
+    <section class="py-5" id="Blogs">
+      <div class="2xl:container mx-auto py-5">
+        <div class="w-[90%] mx-auto py-5">
+          <h1 class="text-center font-[poppins] text-[30px] font-[500]">
+            Our<span class="bg-orange-500 px-4 text-white ml-3">Blogs</span>
+          </h1>
+        </div>
+        <div class="w-[90%] mx-auto grid grid-cols-1 gap-4 md:grid-cols-3 py-5">
+          <!-- card start -->
+
+          <div class="max-w-sm rounded overflow-hidden shadow-lg bg-white">
+            <img
+              class="w-full h-48 object-cover"
+              src="https://ik.imagekit.io/sy9qynug0/blogs/fruits.jpg"
+              alt="img"
+            />
+            <div
+              class="px-5 py-4 flex justify-between text-[14px] font-[poppins]"
+            >
+              <p>
+                <span class="text-orange-500"
+                  ><i class="fa-solid fa-user"></i></span
+                >By Admin
+              </p>
+              <p>
+                <span class="text-orange-500"
+                  ><i class="fa-solid fa-calendar"></i></span
+                >1st May,2025
+              </p>
+            </div>
+            <hr />
+            <div class="px-5 py-4 space-y-2">
+              <div class="font-[poppins] text-[20px] font-[500] text-green-900">
+                Fresh and Healthy Organic Fruits
+              </div>
+              <p class="font-[poppins] text-[14px]">
+                Some quick example text to build on the card title and make up
+              </p>
+            </div>
+
+            <div class="px-5 pt-4 pb-6">
+              <a
+                href="#"
+                class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+              >
+                Read More
+              </a>
+            </div>
+          </div>
+
+          <div class="max-w-sm rounded overflow-hidden shadow-lg bg-white">
+            <img
+              class="w-full h-48 object-cover"
+              src="https://ik.imagekit.io/sy9qynug0/blogs/meat.jpg"
+              alt="img"
+            />
+            <div
+              class="px-5 py-4 flex justify-between text-[14px] font-[poppins]"
+            >
+              <p>
+                <span class="text-orange-500"
+                  ><i class="fa-solid fa-user"></i></span
+                >By Admin
+              </p>
+              <p>
+                <span class="text-orange-500"
+                  ><i class="fa-solid fa-calendar"></i></span
+                >1st May,2025
+              </p>
+            </div>
+            <hr />
+            <div class="px-5 py-4 space-y-2">
+              <div class="font-[poppins] text-[20px] font-[500] text-green-900">
+                Fresh and Healthy Organic Meats
+              </div>
+              <p class="font-[poppins] text-[14px]">
+                Some quick example text to build on the card title and make up
+              </p>
+            </div>
+
+            <div class="px-5 pt-4 pb-6">
+              <a
+                href="#"
+                class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+              >
+                Read More
+              </a>
+            </div>
+          </div>
+
+          <div class="max-w-sm rounded overflow-hidden shadow-lg bg-white">
+            <img
+              class="w-full h-48 object-cover"
+              src="https://ik.imagekit.io/sy9qynug0/blogs/vegetables.jpg"
+              alt="img"
+            />
+            <div
+              class="px-5 py-4 flex justify-between text-[14px] font-[poppins]"
+            >
+              <p>
+                <span class="text-orange-500"
+                  ><i class="fa-solid fa-user"></i></span
+                >By Admin
+              </p>
+              <p>
+                <span class="text-orange-500"
+                  ><i class="fa-solid fa-calendar"></i></span
+                >1st May,2025
+              </p>
+            </div>
+            <hr />
+            <div class="px-5 py-4 space-y-2">
+              <div class="font-[poppins] text-[20px] font-[500] text-green-900">
+                Fresh and Healthy Organic Vegetables
+              </div>
+              <p class="font-[poppins] text-[14px]">
+                Some quick example text to build on the card title and make up
+              </p>
+            </div>
+
+            <div class="px-5 pt-4 pb-6">
+              <a
+                href="#"
+                class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+              >
+                Read More
+              </a>
+            </div>
+          </div>
+          <!-- card end -->
+        </div>
+      </div>
+    </section>
+    <!-- blogs end section -->
+
+    <!--8. footer section start -->
+    <footer>
+      <div class="2xl:container mx-auto py-5 bg-[#FFF]">
+        <div
+          class="w-[90%] mx-auto grid grid-cols-1 gap-3 md:grid-cols-2 lg:grid-cols-4 py-5 "
+        >
+          <!-- start -->
+
+          <div class="py-6 space-y-6">
+            <!-- logo -->
+            <div class="flex flex-row gap-1 justify-center md:justify-start ">
+              <i
+                class="fa-solid fa-basket-shopping text-[20px] mt-1 text-green-900"
+              ></i>
+
+              <p class="font-[poppins] text-[21px] font-[600] text-green-900 ">
+                Greenmart
+              </p>
+            </div>
+            <!-- info -->
+            <p class="font-[poppins] text-[14px] text-center md:text-start">
+              Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+              Suscipit, aliquid! Lorem, ipsum dolor.
+            </p>
+            <!-- social icons -->
+            <div class="flex gap-2 justify-center md:justify-start">
+              <div
+                class="flex items-center justify-center w-9 h-9 border-0 rounded-sm bg-green-200 hover:bg-green-900"
+                id="search-icon"
+              >
+                <i class="fa-brands fa-facebook-f text-[21px]"></i>
+              </div>
+
+              <div
+                class="flex items-center justify-center w-9 h-9 border-0 rounded-sm bg-green-200 hover:bg-green-900"
+                id="search-icon"
+              >
+                <i class="fa-brands fa-x-twitter text-[21px]"></i>
+              </div>
+
+              <div
+                class="flex items-center justify-center w-9 h-9 border-0 rounded-sm bg-green-200 hover:bg-green-900"
+                id="search-icon"
+              >
+                <i class="fa-brands fa-instagram text-[21px]"></i>
+              </div>
+
+              <div
+                class="flex items-center justify-center w-9 h-9 border-0 rounded-sm bg-green-200 hover:bg-green-900"
+                id="search-icon"
+              >
+                <i class="fa-brands fa-linkedin text-[21px]"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="py-6 space-y-4">
+            <p class="font-[poppins] text-[21px] font-[600] text-green-900 text-center md:text-start">
+              Contact Info
+            </p>
+            <p class="font-[poppins] text-[14px] text-center md:text-start">
+              <span class="text-orange-500"
+                ><i class="fa-solid fa-phone"></i></span
+              >+123-456-7890
+            </p>
+            <p class="font-[poppins] text-[14px] text-center md:text-start">
+              <span class="text-orange-500"
+                ><i class="fa-solid fa-phone"></i></span
+              >+111-222-3333
+            </p>
+            <p class="font-[poppins] text-[14px] text-center md:text-start">
+              <span class="text-orange-500"
+                ><i class="fa-solid fa-envelope"></i></span
+              >Greenmart@Gmail.com
+            </p>
+            <p class="font-[poppins] text-[14px] text-center md:text-start">
+              <span class="text-orange-500"
+                ><i class="fa-solid fa-location-dot"></i></span
+              >mumbai,India-400104
+            </p>
+          </div>
+
+          <div class="py-6 space-y-4">
+            <p class="font-[poppins] text-[21px] font-[600] text-green-900 text-center md:text-start">
+              Quick Links
+            </p>
+            <ul class="flex flex-col gap-4 font-[poppins] text-[14px] items-center md:items-start">
+              <a href="#Home"><li class="hover:text-green-950">Home</li></a>
+              <a href="#Features"
+                ><li class="hover:text-green-950">Features</li></a
+              >
+              <a href="#Products"
+                ><li class="hover:text-green-950">Products</li></a
+              >
+              <a href="#Categories"
+                ><li class="hover:text-green-950">categories</li></a
+              >
+              <a href="#Review"><li class="hover:text-green-950">Review</li></a>
+              <a href="#Blogs"><li class="hover:text-green-950">Blogs</li></a>
+            </ul>
+          </div>
+
+          <div class="py-6 space-y-5">
+            <p class="font-[poppins] text-[21px] font-[600] text-green-900 text-center md:text-start">
+              News Letter
+            </p>
+            <p class="font-[poppins] text-[14px] text-center md:text-start">
+              Subscribe For Latest Updates
+            </p>
+            <div class="flex justify-center md:justify-start">
+              <input type="text" placeholder="Your email" class="w-[250px] bg-[#ECEFEB] py-2 rounded-md font-[poppins] focus:outline-none" />
+             
+            </div>
+            <div class="flex justify-center md:justify-start">
+              <button
+                class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+              >
+               Subscribe
+              </button>
+            </div>
+             
+
+            <div class="flex justify-center gap-3 md:justify-start">
+              <i
+                class="fa-brands fa-cc-visa text-[26px]"
+                style="color: #1A1F71"
+              ></i>
+              <i class="fa-solid fa-credit-card text-[26px]"></i>
+              <i class="fa-brands fa-google-pay w-10 h-6 bg-[orange] text-[#4285F4] text-[26px]"></i>
+              <i
+                class="fa-brands fa-cc-paypal text-[26px]"
+                style="color:#0057A2"
+              ></i>
+            </div>
+          </div>
+          <!-- end -->
+        </div>
+      </div>
+    </footer>
+    <!-- footer section end-->
+    <script src="index.js"></script>
+  </body>
+</html>

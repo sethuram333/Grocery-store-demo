@@ -1,0 +1,13 @@
+.hero-banner {
+  background-image: url("https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/73940905_9824642.jpg");
+  height: 60vh;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.card-img {
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
