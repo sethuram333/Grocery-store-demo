@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grocery || categories</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-[#eee]">
+    <!-- header -->
+    <div class="2xl:container mx-auto bg- bg-[#FFF] shadow-xl">
+      <div class="w-[90%] mx-auto grid grid-cols-2 py-5">
+        <!-- logo -->
+        <div class="flex flex-row gap-1">
+          <i
+            class="fa-solid fa-basket-shopping text-[20px] mt-1 text-green-900"
+          ></i>
+
+          <p class="font-[poppins] text-[21px] font-[600] text-green-900">
+            Greenmart
+          </p>
+        </div>
+        <!-- search,cart,login,menu -->
+        <div class="flex flex-row justify-end gap-1">
+          <!-- search icon -->
+          <div
+            class="flex items-center justify-center w-9 h-9 border-0 rounded-sm bg-green-200 hover:bg-green-900"
+            id="search-icon"
+          >
+            <i class="fa-solid fa-magnifying-glass text-[21px]"></i>
+          </div>
+          <!-- cart icon -->
+          <div
+            class="flex items-center justify-center w-9 h-9 border-0 rounded-sm bg-green-200 hover:bg-green-900"
+          >
+            <i class="fa-solid fa-cart-shopping text-[21px]"></i>
+          </div>
+          <!-- profile icon -->
+          <div
+            class="flex items-center justify-center w-9 h-9 border-0 rounded-sm bg-green-200 hover:bg-green-900"
+          >
+            <i class="fa-solid fa-user text-[21px]"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Search Box -->
+    <div
+      class="hidden w-[90%] mx-auto bg-green-200 rounded-lg p-28 shadow-lg fixed top-28 left-1/2 transform -translate-x-1/2 z-50 max-w-4xl"
+      id="search-box"
+    >
+      <div class="flex flex-col md:flex-row gap-3 justify-center items-center">
+        <input
+          type="search"
+          placeholder="Search groceries..."
+          class="w-[90%] px-3 py-2 border rounded-lg focus:outline-none font-[poppins]"
+        />
+
+        <button
+          class="rounded py-2 px-3 font-[poppins] bg-green-800 text-white hover:bg-yellow-500"
+        >
+          search
+        </button>
+      </div>
+    </div>
+
+    <!-- products -->
+    <section class="py-5">
+      <div class="2xl:container mx-auto">
+        
+        <!-- fruits -->
+        <section id="fruits">
+          <div class="w-[90%] mx-auto py-5">
+            <h1
+              class="text-center md:text-start py-5 font-[poppins] text-[30px] font-[500]"
+            >
+              Fruits
+            </h1>
+          </div>
+
+          <div
+            class="w-[90%] mx-auto bg-[#FFF] shadow-xl py-5 px-5 gap-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4"
+          >
+            <!-- cards start-->
+            <div class="bg-[#fff] rounded-sm shadow-xl">
+              <div
+                class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+              >
+                <img
+                  src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/products/orange.jpg"
+                  alt="organic-img"
+                  class="h-[200px]"
+                />
+                <h1
+                  class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+                >
+                  Fresh Orange
+                </h1>
+                <p class="font-[poppins] text-center text-[14px]">
+                  $4.99-$10.99
+                </p>
+                <button
+                  class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+
+            <div class="bg-[#fff] rounded-sm shadow-xl">
+              <div
+                class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+              >
+                <img
+                  src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/products/fruits/download%20(2).jpeg"
+                  alt="organic-img"
+                  class="h-[200px]"
+                />
+                <h1
+                  class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+                >
+                  Fresh Banana
+                </h1>
+                <p class="font-[poppins] text-center text-[14px]">
+                  $4.99-$10.99
+                </p>
+                <button
+                  class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+
+            <div class="bg-[#fff] rounded-sm shadow-xl">
+              <div
+                class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+              >
+                <img
+                  src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/products/fruits/download%20(1).jpeg"
+                  alt="organic-img"
+                  class="h-[200px]"
+                />
+                <h1
+                  class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+                >
+                  Fresh Grapes
+                </h1>
+                <p class="font-[poppins] text-center text-[14px]">
+                  $4.99-$10.99
+                </p>
+                <button
+                  class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+
+            <div class="bg-[#fff] rounded-sm shadow-xl">
+              <div
+                class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+              >
+                <img
+                  src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/products/fruits/download.jpeg"
+                  alt="organic-img"
+                  class="h-[200px]"
+                />
+                <h1
+                  class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+                >
+                  Fresh Apple
+                </h1>
+                <p class="font-[poppins] text-center text-[14px]">
+                  $4.99-$10.99
+                </p>
+                <button
+                  class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+            <!-- cards end -->
+          </div>
+        </section>
+        <!-- fruits end -->
+
+        <!-- Vegitables -->
+        <section id="vegitables">
+          <div class="w-[90%] mx-auto py-5">
+            <h1
+              class="text-center md:text-start py-5 font-[poppins] text-[30px] font-[500]"
+            >
+              Vegitables
+            </h1>
+          </div>
+
+          <div
+            class="w-[90%] mx-auto bg-[#FFF] shadow-xl py-5 px-5 gap-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4"
+          >
+            <!-- cards start-->
+            <div class="bg-[#fff] rounded-sm shadow-xl">
+              <div
+                class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+              >
+                <img
+                  src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/products/onion.jpg?updatedAt=1759396791941"
+                  alt="organic-img"
+                  class="h-[200px]"
+                />
+                <h1
+                  class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+                >
+                  Onion
+                </h1>
+                <p class="font-[poppins] text-center text-[14px]">
+                  $4.99-$10.99
+                </p>
+                <button
+                  class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+
+            <div class="bg-[#fff] rounded-sm shadow-xl">
+              <div
+                class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+              >
+                <img
+                  src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/products/vegies/download%20(3).jpeg"
+                  alt="organic-img"
+                  class="h-[200px]"
+                />
+                <h1
+                  class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+                >
+                  Tomato
+                </h1>
+                <p class="font-[poppins] text-center text-[14px]">
+                  $4.99-$10.99
+                </p>
+                <button
+                  class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+
+            <div class="bg-[#fff] rounded-sm shadow-xl">
+              <div
+                class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+              >
+                <img
+                  src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/products/vegies/download%20(4).jpeg"
+                  alt="organic-img"
+                  class="h-[200px]"
+                />
+                <h1
+                  class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+                >
+                  Potato
+                </h1>
+                <p class="font-[poppins] text-center text-[14px]">
+                  $4.99-$10.99
+                </p>
+                <button
+                  class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+
+            <div class="bg-[#fff] rounded-sm shadow-xl">
+              <div
+                class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+              >
+                <img
+                  src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/products/vegies/download%20(5).jpeg"
+                  alt="organic-img"
+                  class="h-[200px]"
+                />
+                <h1
+                  class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+                >
+                  Ladies Finger
+                </h1>
+                <p class="font-[poppins] text-center text-[14px]">
+                  $4.99-$10.99
+                </p>
+                <button
+                  class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+            <!-- cards end -->
+          </div>
+        </section>
+        <!-- vegitables end -->
+
+        <!-- Meats start -->
+        <section id="meats">
+          <div class="w-[90%] mx-auto py-5">
+            <h1
+              class="text-center md:text-start py-5 font-[poppins] text-[30px] font-[500]"
+            >
+              Meat products
+            </h1>
+          </div>
+
+          <div
+            class="w-[90%] mx-auto bg-[#FFF] shadow-xl py-5 px-5 gap-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4"
+          >
+            <!-- cards start-->
+            <div class="bg-[#fff] rounded-sm shadow-xl">
+              <div
+                class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+              >
+                <img
+                  src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/products/meats/Raw%20chicken%20fillets%20close%20up%20isolated%20without_.jpeg"
+                  alt="organic-img"
+                  class="h-[200px]"
+                />
+                <h1
+                  class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+                >
+                  Chicken
+                </h1>
+                <p class="font-[poppins] text-center text-[14px]">
+                  $4.99-$10.99
+                </p>
+                <button
+                  class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+
+            <div class="bg-[#fff] rounded-sm shadow-xl">
+              <div
+                class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+              >
+                <img
+                  src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/products/meats/Get%20over%2040_%20of%20your%20recommended%20daily%20value%20(DV)_.jpeg"
+                  alt="organic-img"
+                  class="h-[200px]"
+                />
+                <h1
+                  class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+                >
+                  Mutton
+                </h1>
+                <p class="font-[poppins] text-center text-[14px]">
+                  $4.99-$10.99
+                </p>
+                <button
+                  class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+
+            <div class="bg-[#fff] rounded-sm shadow-xl">
+              <div
+                class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+              >
+                <img
+                  src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/products/meats/Red%20beef%20meat%20chunks%20on%20white%20plate%20isolated%20on_.jpeg"
+                  alt="organic-img"
+                  class="h-[200px]"
+                />
+                <h1
+                  class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+                >
+                  Beaf
+                </h1>
+                <p class="font-[poppins] text-center text-[14px]">
+                  $4.99-$10.99
+                </p>
+                <button
+                  class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+
+            <div class="bg-[#fff] rounded-sm shadow-xl">
+              <div
+                class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+              >
+                <img
+                  src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/products/meats/Greek%20Fish%20Translated_%20A%20Guide%20to%20Greece's%20Seafood%20-%20Greece%20Is.jpeg"
+                  alt="organic-img"
+                  class="h-[200px]"
+                />
+                <h1
+                  class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+                >
+                  Fish
+                </h1>
+                <p class="font-[poppins] text-center text-[14px]">
+                  $4.99-$10.99
+                </p>
+                <button
+                  class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+            <!-- cards end -->
+          </div>
+        </section>
+
+        <!-- meats end -->
+
+        <!-- dairy start -->
+        <section id="dairy">
+          <div class="w-[90%] mx-auto py-5">
+            <h1
+              class="text-center md:text-start py-5 font-[poppins] text-[30px] font-[500]"
+            >
+              Dairy Products
+            </h1>
+          </div>
+
+          <div
+            class="w-[90%] mx-auto bg-[#FFF] shadow-xl py-5 px-5 gap-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4"
+          >
+            <!-- cards start-->
+            <div class="bg-[#fff] rounded-sm shadow-xl">
+              <div
+                class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+              >
+                <img
+                  src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/products/dailry%20products/Paneer%20Cheese%20Cubes%20On%20A%20Plate%20Transparent%20Background,%20Paneer,%20Cheese,%20Cubes%20PNG%20Transparent%20Image%20and%20Clipart%20for%20Free%20Download.jpeg"
+                  alt="organic-img"
+                  class="h-[200px]"
+                />
+                <h1
+                  class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+                >
+                  Paneer
+                </h1>
+                <p class="font-[poppins] text-center text-[14px]">
+                  $4.99-$10.99
+                </p>
+                <button
+                  class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+
+            <div class="bg-[#fff] rounded-sm shadow-xl">
+              <div
+                class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+              >
+                <img
+                  src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/products/dailry%20products/658d3afd-8cc4-432a-bd66-ff2fb44e2b62.jpeg"
+                  alt="organic-img"
+                  class="h-[200px]"
+                />
+                <h1
+                  class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+                >
+                  Cheese
+                </h1>
+                <p class="font-[poppins] text-center text-[14px]">
+                  $4.99-$10.99
+                </p>
+                <button
+                  class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+
+            <div class="bg-[#fff] rounded-sm shadow-xl">
+              <div
+                class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+              >
+                <img
+                  src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/products/dailry%20products/b9e92e01-7f9c-44be-b321-8e397442a15e.jpeg"
+                  alt="organic-img"
+                  class="h-[200px]"
+                />
+                <h1
+                  class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+                >
+                  Butter
+                </h1>
+                <p class="font-[poppins] text-center text-[14px]">
+                  $4.99-$10.99
+                </p>
+                <button
+                  class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+
+            <div class="bg-[#fff] rounded-sm shadow-xl">
+              <div
+                class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+              >
+                <img
+                  src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/products/dailry%20products/AI%20Emoji%20Generator.jpeg"
+                  alt="organic-img"
+                  class="h-[200px]"
+                />
+                <h1
+                  class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+                >
+                  Milk
+                </h1>
+                <p class="font-[poppins] text-center text-[14px]">
+                  $4.99-$10.99
+                </p>
+                <button
+                  class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+            <!-- cards end -->
+          </div>
+        </section>
+
+        <!-- dairy end -->
+
+        <!-- rice start -->
+        <section id="rice">
+          <div class="w-[90%] mx-auto py-5">
+            <h1
+              class="text-center md:text-start py-5 font-[poppins] text-[30px] font-[500]"
+            >
+              Rice and Flour Products
+            </h1>
+          </div>
+
+          <div
+            class="w-[90%] mx-auto bg-[#FFF] shadow-xl py-5 px-5 gap-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4"
+          >
+            <!-- cards start-->
+            <div class="bg-[#fff] rounded-sm shadow-xl">
+              <div
+                class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+              >
+                <img
+                  src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/products/rice%20and%20flours/Rice%20Flour%20Vs%20Glutinous%20Rice%20Flour%20_%20Taste,___.jpeg"
+                  class="h-[200px]"
+                />
+                <h1
+                  class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+                >
+                  Rice Flour
+                </h1>
+                <p class="font-[poppins] text-center text-[14px]">
+                  $4.99-$10.99
+                </p>
+                <button
+                  class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+
+            <div class="bg-[#fff] rounded-sm shadow-xl">
+              <div
+                class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+              >
+                <img
+                  src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/products/rice%20and%20flours/70,200%EA%B0%9C%20%EC%9D%B4%EC%83%81%EC%9D%98%20Rice%20%EC%8A%A4%ED%86%A1%20%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8,%20Royalty-Free%20%EB%B2%A1%ED%84%B0%20%EA%B7%B8%EB%9E%98%ED%94%BD%20%EB%B0%8F%20%ED%81%B4%EB%A6%BD%20%EC%95%84%ED%8A%B8%20-%20iStock.jpeg"
+                  alt="organic-img"
+                  class="h-[200px]"
+                />
+                <h1
+                  class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+                >
+                  Rice
+                </h1>
+                <p class="font-[poppins] text-center text-[14px]">
+                  $4.99-$10.99
+                </p>
+                <button
+                  class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+
+            <div class="bg-[#fff] rounded-sm shadow-xl">
+              <div
+                class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+              >
+                <img
+                  src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/products/rice%20and%20flours/c6be81cd-3ff8-44d3-b175-60f9e7fe2393.jpeg"
+                  alt="organic-img"
+                  class="h-[200px]"
+                />
+                <h1
+                  class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+                >
+                  Bread
+                </h1>
+                <p class="font-[poppins] text-center text-[14px]">
+                  $4.99-$10.99
+                </p>
+                <button
+                  class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+
+            <div class="bg-[#fff] rounded-sm shadow-xl">
+              <div
+                class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+              >
+                <img
+                  src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/products/rice%20and%20flours/Ragi%20Flour%20Design%20_%20PackagingDesignAgency_%20Delhi__Enquiry%20_%20jaideep@nuclaysolutions_com.jpeg"
+                  alt="organic-img"
+                  class="h-[200px]"
+                />
+                <h1
+                  class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+                >
+                  Ragi Flour
+                </h1>
+                <p class="font-[poppins] text-center text-[14px]">
+                  $4.99-$10.99
+                </p>
+                <button
+                  class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+            <!-- cards end -->
+          </div>
+        </section>
+
+        <!-- rice end -->
+
+        <!-- cereals start -->
+        <section id="cereals">
+          <div class="w-[90%] mx-auto py-5">
+            <h1
+              class="text-center md:text-start py-5 font-[poppins] text-[30px] font-[500]"
+            >
+              Cereal Products
+            </h1>
+          </div>
+
+          <div
+            class="w-[90%] mx-auto bg-[#FFF] shadow-xl py-5 px-5 gap-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4"
+          >
+            <!-- cards start-->
+            <div class="bg-[#fff] rounded-sm shadow-xl">
+              <div
+                class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+              >
+                <img
+                  src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/products/cereals/Cookies%20aux%20corn%20flakes.jpeg"
+                  alt="organic-img"
+                  class="h-[200px]"
+                />
+                <h1
+                  class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+                >
+                  Corn Flakes
+                </h1>
+                <p class="font-[poppins] text-center text-[14px]">
+                  $4.99-$10.99
+                </p>
+                <button
+                  class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+
+            <div class="bg-[#fff] rounded-sm shadow-xl">
+              <div
+                class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+              >
+                <img
+                  src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/products/cereals/Bowl%20of%20oatmeal%20isolated%20on%20white%20_%20Premium%20Photo.jpeg"
+                  alt="organic-img"
+                  class="h-[200px]"
+                />
+                <h1
+                  class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+                >
+                  Oats
+                </h1>
+                <p class="font-[poppins] text-center text-[14px]">
+                  $4.99-$10.99
+                </p>
+                <button
+                  class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+
+            <div class="bg-[#fff] rounded-sm shadow-xl">
+              <div
+                class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+              >
+                <img
+                  src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/products/cereals/Finger%20Millet%20_%20Nachani%20_%20Ragi%20Seeds%20_%20Organic%20Whole%20Grains%20Premium%20Quality%20_%20eBay.jpeg"
+                  alt="organic-img"
+                  class="h-[200px]"
+                />
+                <h1
+                  class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+                >
+                  Millets
+                </h1>
+                <p class="font-[poppins] text-center text-[14px]">
+                  $4.99-$10.99
+                </p>
+                <button
+                  class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+
+            <div class="bg-[#fff] rounded-sm shadow-xl">
+              <div
+                class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+              >
+                <img
+                  src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/products/cereals/Masienda%20_%20The%20Better%20Masa%20Company%20_%20Free%20shipping%20on%20orders%20of%20$125+.jpeg"
+                  alt="organic-img"
+                  class="h-[200px]"
+                />
+                <h1
+                  class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+                >
+                  Corn
+                </h1>
+                <p class="font-[poppins] text-center text-[14px]">
+                  $4.99-$10.99
+                </p>
+                <button
+                  class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+            <!-- cards end -->
+          </div>
+        </section>
+
+        <!-- cereals end -->
+
+        <!-- spices start -->
+        <section id="spices">
+          <div class="w-[90%] mx-auto py-5">
+            <h1
+              class="text-center md:text-start py-5 font-[poppins] text-[30px] font-[500]"
+            >
+              Spices products
+            </h1>
+          </div>
+
+          <div
+            class="w-[90%] mx-auto bg-[#FFF] shadow-xl py-5 px-5 gap-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4"
+          >
+            <!-- cards start-->
+            <div class="bg-[#fff] rounded-sm shadow-xl">
+              <div
+                class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+              >
+                <img
+                  src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/products/spices%20products/WhatsApp%20Image%202025-10-03%20at%2020.30.53_9a1e32f7.jpg"
+                  alt="organic-img"
+                  class="h-[200px]"
+                />
+                <h1
+                  class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+                >
+                  Chilli Powder
+                </h1>
+                <p class="font-[poppins] text-center text-[14px]">
+                  $4.99-$10.99
+                </p>
+                <button
+                  class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+
+            <div class="bg-[#fff] rounded-sm shadow-xl">
+              <div
+                class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+              >
+                <img
+                  src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/products/spices%20products/WhatsApp%20Image%202025-10-03%20at%2020.30.53_709b1267.jpg"
+                  alt="organic-img"
+                  class="h-[200px]"
+                />
+                <h1
+                  class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+                >
+                  Turmeric Powder
+                </h1>
+                <p class="font-[poppins] text-center text-[14px]">
+                  $4.99-$10.99
+                </p>
+                <button
+                  class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+
+            <div class="bg-[#fff] rounded-sm shadow-xl">
+              <div
+                class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+              >
+                <img
+                  src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/products/spices%20products/WhatsApp%20Image%202025-10-03%20at%2020.30.54_b7f7d611.jpg"
+                  alt="organic-img"
+                  class="h-[200px]"
+                />
+                <h1
+                  class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+                >
+                  Black Pepper Powder
+                </h1>
+                <p class="font-[poppins] text-center text-[14px]">
+                  $4.99-$10.99
+                </p>
+                <button
+                  class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+
+            <div class="bg-[#fff] rounded-sm shadow-xl">
+              <div
+                class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+              >
+                <img
+                  src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/products/spices%20products/WhatsApp%20Image%202025-10-03%20at%2020.30.54_22b0ca65.jpg"
+                  alt="organic-img"
+                  class="h-[200px]"
+                />
+                <h1
+                  class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+                >
+                  Salt
+                </h1>
+                <p class="font-[poppins] text-center text-[14px]">
+                  $4.99-$10.99
+                </p>
+                <button
+                  class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+            <!-- cards end -->
+          </div>
+        </section>
+
+        <!-- spices end -->
+
+        <!-- biscuts start -->
+        <section id="biscuts">
+          <div class="w-[90%] mx-auto py-5">
+            <h1
+              class="text-center md:text-start py-5 font-[poppins] text-[30px] font-[500]"
+            >
+              Biscuts and cookies
+            </h1>
+          </div>
+
+          <div
+            class="w-[90%] mx-auto bg-[#FFF] shadow-xl py-5 px-5 gap-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4"
+          >
+            <!-- cards start-->
+            <div class="bg-[#fff] rounded-sm shadow-xl">
+              <div
+                class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+              >
+                <img
+                  src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/products/spices%20products/WhatsApp%20Image%202025-10-03%20at%2020.32.29_07b1aeef.jpg"
+                  alt="organic-img"
+                  class="h-[200px]"
+                />
+                <h1
+                  class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+                >
+                  cookie
+                </h1>
+                <p class="font-[poppins] text-center text-[14px]">
+                  $4.99-$10.99
+                </p>
+                <button
+                  class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+
+            <div class="bg-[#fff] rounded-sm shadow-xl">
+              <div
+                class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+              >
+                <img
+                  src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/products/spices%20products/WhatsApp%20Image%202025-10-03%20at%2020.32.29_c7bd1d43.jpg"
+                  alt="organic-img"
+                  class="h-[200px]"
+                />
+                <h1
+                  class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+                >
+                  Choco Cookie
+                </h1>
+                <p class="font-[poppins] text-center text-[14px]">
+                  $4.99-$10.99
+                </p>
+                <button
+                  class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+
+            <div class="bg-[#fff] rounded-sm shadow-xl">
+              <div
+                class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+              >
+                <img
+                  src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/products/spices%20products/WhatsApp%20Image%202025-10-03%20at%2020.32.30_2a62fa5e.jpg"
+                  alt="organic-img"
+                  class="h-[200px]"
+                />
+                <h1
+                  class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+                >
+                  Oreo Cookie
+                </h1>
+                <p class="font-[poppins] text-center text-[14px]">
+                  $4.99-$10.99
+                </p>
+                <button
+                  class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+
+            <div class="bg-[#fff] rounded-sm shadow-xl">
+              <div
+                class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+              >
+                <img
+                  src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/products/spices%20products/WhatsApp%20Image%202025-10-03%20at%2020.32.29_8cf2358d.jpg"
+                  alt="organic-img"
+                  class="h-[200px]"
+                />
+                <h1
+                  class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+                >
+                  Butter cookie
+                </h1>
+                <p class="font-[poppins] text-center text-[14px]">
+                  $4.99-$10.99
+                </p>
+                <button
+                  class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+            <!-- cards end -->
+          </div>
+        </section>
+
+        <!-- biscuts end -->
+
+        <!-- back to home -->
+        <div class="w-[90%] mx-auto flex justify-center py-10">
+          <a href="../index.html"
+            ><button class="bg-black text-white py-2 px-3 rounded-md">
+              Back To Home
+            </button></a
+          >
+        </div>
+      </div>
+    </section>
+
+    <script src="../index.js"></script>
+  </body>
+</html>

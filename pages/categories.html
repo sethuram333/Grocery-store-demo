@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grocery || categories</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-[#eee]">
+    <!-- header -->
+    <div class="2xl:container mx-auto bg- bg-[#FFF] shadow-xl">
+      <div class="w-[90%] mx-auto grid grid-cols-2 py-5">
+        <!-- logo -->
+        <div class="flex flex-row gap-1">
+          <i
+            class="fa-solid fa-basket-shopping text-[20px] mt-1 text-green-900"
+          ></i>
+
+          <p class="font-[poppins] text-[21px] font-[600] text-green-900">
+            Greenmart
+          </p>
+        </div>
+        <!-- search,cart,login,menu -->
+        <div class="flex flex-row justify-end gap-1">
+          <!-- search icon -->
+          <div
+            class="flex items-center justify-center w-9 h-9 border-0 rounded-sm bg-green-200 hover:bg-green-900"
+            id="search-icon"
+          >
+            <i class="fa-solid fa-magnifying-glass text-[21px]"></i>
+          </div>
+          <!-- cart icon -->
+          <div
+            class="flex items-center justify-center w-9 h-9 border-0 rounded-sm bg-green-200 hover:bg-green-900"
+          >
+            <i class="fa-solid fa-cart-shopping text-[21px]"></i>
+          </div>
+          <!-- profile icon -->
+          <div
+            class="flex items-center justify-center w-9 h-9 border-0 rounded-sm bg-green-200 hover:bg-green-900"
+          >
+            <i class="fa-solid fa-user text-[21px]"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Search Box -->
+    <div
+      class="hidden w-[90%] mx-auto bg-green-200 rounded-lg p-28 shadow-lg fixed top-28 left-1/2 transform -translate-x-1/2 z-50 max-w-4xl"
+      id="search-box"
+    >
+      <div class="flex flex-col md:flex-row gap-3 justify-center items-center">
+        <input
+          type="search"
+          placeholder="Search groceries..."
+          class="w-[90%] px-3 py-2 border rounded-lg focus:outline-none font-[poppins]"
+        />
+
+        <button
+          class="rounded py-2 px-3 font-[poppins] bg-green-800 text-white hover:bg-yellow-500"
+        >
+          search
+        </button>
+      </div>
+    </div>
+
+    <section class="py-5">
+      <div class="2xl:container mx-auto">
+        <!-- heading -->
+        <div class="w-[90%] mx-auto">
+          <h1 class="text-center py-5 font-[poppins] text-[30px] font-[500]">
+            Categories
+          </h1>
+        </div>
+
+        <!-- categories -->
+        <div
+          class="w-[90%] mx-auto bg-green-100 shadow-xl py-5 px-5 grid gap-3 grid-cols-1 md:grid-cols-2 lg:grid-cols-4"
+        >
+          <!-- cards section-->
+
+          <!-- card start -->
+          <div class="bg-[#fff] rounded-sm">
+            <div
+              class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+            >
+              <img
+                src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/categories/vegetables.jpg"
+                alt="organic-veg"
+                class="h-[200px]"
+              />
+              <h1
+                class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+              >
+                Organic Vegitables
+              </h1>
+              <p class="font-[poppins] text-center text-[14px]">Upto 45% off</p>
+              <a href="../pages/products.html#vegitables"><button
+                class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+              >
+                View Products
+              </button></a>
+              
+            </div>
+          </div>
+          <!-- card end -->
+
+          <!-- card start -->
+          <div class="bg-[#fff] rounded-sm">
+            <div
+              class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+            >
+              <img
+                src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/categories/fruits.jpg"
+                alt="organic-Fruits"
+                class="h-[200px]"
+              />
+              <h1
+                class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+              >
+                Fresh Fruits
+              </h1>
+              <p class="font-[poppins] text-center text-[14px]">Upto 45% off</p>
+               <a href="../pages/products.html#fruits"><button
+                class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+              >
+                View Products
+              </button></a>
+            </div>
+          </div>
+          <!-- card end -->
+
+          <!-- card start -->
+          <div class="bg-[#fff] rounded-sm">
+            <div
+              class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+            >
+              <img
+                src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/categories/dairy.jpg"
+                alt="organic-veg"
+                class="h-[200px]"
+              />
+              <h1
+                class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+              >
+                Dairy Products
+              </h1>
+              <p class="font-[poppins] text-center text-[14px]">Upto 45% off</p>
+              <a href="../pages/products.html#dairy"><button
+                class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+              >
+                View Products
+              </button></a>
+            </div>
+          </div>
+          <!-- card end -->
+
+          <!-- card start -->
+          <div class="bg-[#fff] rounded-sm">
+            <div
+              class="border border-yellow-300 m-1 py-5  flex flex-col justify-center items-center gap-4"
+            >
+              <img
+                src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/categories/meat%20products.jpg"
+                alt="organic-veg"
+                class="h-[200px]"
+              />
+              <h1
+                class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+              >
+                Fresh meat
+              </h1>
+              <p class="font-[poppins] text-center text-[14px]">Upto 45% off</p>
+              <a href="../pages/products.html#meats"><button
+                class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+              >
+                View Products
+              </button></a>
+            </div>
+          </div>
+          <!-- card end -->
+
+           <!-- card start -->
+          <div class="bg-[#fff] rounded-sm">
+            <div
+              class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+            >
+              <img
+                src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/categories/rice.jpg"
+                alt="img"
+                class="h-[200px]"
+              />
+              <h1
+                class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+              >
+                Organic Rice
+              </h1>
+              <p class="font-[poppins] text-center text-[14px]">Upto 45% off</p>
+               <a href="../pages/products.html#rice"><button
+                class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+              >
+                View Products
+              </button></a>
+            </div>
+          </div>
+          <!-- card end -->
+
+          <!-- card start -->
+          <div class="bg-[#fff] rounded-sm">
+            <div
+              class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+            >
+              <img
+                src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/categories/cereals.jpg"
+                alt="cereals"
+                class="h-[200px]"
+              />
+              <h1
+                class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+              >
+                Natural Cereals
+              </h1>
+              <p class="font-[poppins] text-center text-[14px]">Upto 45% off</p>
+              <a href="../pages/products.html#cereals"><button
+                class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+              >
+                View Products
+              </button></a>
+            </div>
+          </div>
+          <!-- card end -->
+
+          <!-- card start -->
+          <div class="bg-[#fff] rounded-sm">
+            <div
+              class="border border-yellow-300 m-1 py-5 flex flex-col justify-center items-center gap-4"
+            >
+              <img
+                src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/categories/spices%20powder.jpg"
+                alt="spices"
+                class="h-[200px]"
+              />
+              <h1
+                class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+              >
+                Organic Spices
+              </h1>
+              <p class="font-[poppins] text-center text-[14px]">Upto 45% off</p>
+              <a href="../pages/products.html#spices"><button
+                class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+              >
+                View Products
+              </button></a>
+            </div>
+          </div>
+          <!-- card end -->
+
+          <!-- card start -->
+          <div class="bg-[#fff] rounded-sm">
+            <div
+              class="border border-yellow-300 m-1 py-5  flex flex-col justify-center items-center gap-4"
+            >
+              <img
+                src="https://ik.imagekit.io/sy9qynug0/grocery%20html,css,js/categories/buiscuts.jpg"
+                alt="Buiscuts"
+                class="h-[200px]"
+              />
+              <h1
+                class="font-[poppins] text-center text-[20px] font-[500] text-green-900"
+              >
+                Buiscuts and Cookies
+              </h1>
+              <p class="font-[poppins] text-center text-[14px]">Upto 45% off</p>
+              <a href="../pages/products.html#biscuts"><button
+                class="font-[poppins] border-2 border-black py-1 px-5 rounded-md"
+              >
+                View Products
+              </button></a>
+            </div>
+          </div>
+          <!-- card end -->
+
+        </div>
+        <!-- cards section end -->
+
+        <!-- back to home -->
+        <div class="w-[90%] mx-auto flex justify-center py-5">
+          <a href="../index.html"
+            ><button class="bg-black text-white py-2 px-3 rounded-md">
+              Back To Home
+            </button></a
+          >
+        </div>
+      </div>
+    </section>
+
+    <script src="../index.js"></script>
+  </body>
+</html>
